@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "ISACA AAIA Exam Prep: Free Study Guide & Video Course (55 Lessons)"
-description: "Free ISACA Advanced in AI Audit (AAIA) study guide. 55 video lessons and detailed notes across AI Governance & Risk, AI Operations, and Auditing AI. By RooCloud."
+description: "Free ISACA Advanced in AI Audit (AAIA) study guide. 55 video lessons paired with concise topic summaries and exam-focused FAQs across AI Governance & Risk, AI Operations, and Auditing AI. By RooCloud."
 keywords: "ISACA AAIA, Advanced in AI Audit, AAIA certification, AAIA exam prep, AI audit course, AI governance, AI operations, auditing AI, AI risk, RooCloud"
 author: "RooCloud"
 image: "https://img.youtube.com/vi/yzTHxb8bKHs/maxresdefault.jpg"
@@ -10,7 +10,7 @@ permalink: /README.html
 
 # ISACA AAIA Certification Prep
 
-Welcome to the ultimate free study guide for the **ISACA Advanced in AI Audit (AAIA)** certification. This repository contains detailed, exam-aligned notes, embedded video lessons, and clear explanations of every concept across all three exam domains. Each of the 55 episodes below pairs a YouTube lesson with an in-depth written article you can read, search, and revise from.
+Welcome to the ultimate free study guide for the **ISACA Advanced in AI Audit (AAIA)** certification. Every chapter of the syllabus pairs a YouTube video lesson with a concise written summary and an exam-focused FAQ — designed for quick scanning, search and last-minute revision. The 55 episodes below cover all three AAIA exam domains.
 
 New episodes are published on the **[RooCloud YouTube channel](https://youtube.com/@roocloud)**, and you can test yourself with chapter-wise multiple-choice questions and full-length practice exams at **[RooCloud.com](https://roocloud.com)**.
 
