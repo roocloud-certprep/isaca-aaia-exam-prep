@@ -75,59 +75,26 @@ permalink: /domain-2-ai-operations/ep37-post-incident-review.html
 
 # AI Post-Incident Review: Lessons Learned and Control Updates
 
-After the fire is out, the real learning begins. This episode of the **ISACA Advanced in AI Audit (AAIA)** exam prep series covers **Phase 5 — Post-Incident Review**, the final step in the five-phase incident-response lifecycle that follows containment, eradication, and recovery. It is the comprehensive evaluation that must happen immediately after any unexpected system issue or security breach. Mastering this process transforms you from someone who just reports problems into a leader who solves them — you can use this exact framework to hold third-party software vendors accountable and ensure your organization does not waste money fixing the same vulnerability twice.
+This episode of the **ISACA Advanced in AI Audit (AAIA)** exam prep series covers Phase 5 — Post-Incident Review, the final step in the five-phase incident-response lifecycle. You'll see how teams run a structured postmortem after an AI failure, the specific audit areas they investigate, and how the lessons feed back into stronger defenses and updated policies. The discussion equips auditors to hold both internal teams and external vendors accountable so the same vulnerability never gets fixed twice.
 
 <div class="video-embed">
   <iframe src="https://www.youtube.com/embed/-1hHxVRmiSs" title="AI Post-Incident Review: Lessons Learned & Control Updates" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-## The Postmortem: A Detailed Autopsy of the Event
-
-When a failure occurs, we conduct what is known as a **postmortem** to uncover the root cause. This is a detailed autopsy of the event designed to identify specific areas where the technology or the surrounding processes need upgrading. We must treat the artificial intelligence system like a multi-stage assembly line and inspect every single checkpoint. The script walks through six mandatory audit areas you must investigate.
-
-## The Six Mandatory Audit Areas
-
-### 1. Data Preprocessing
-
-This refers to the stage where raw information is cleaned, formatted, and organized before the system ever uses it. If the input data is flawed, the final decision will be flawed. Think of a municipal water treatment plant: if the initial intake screens fail to remove large debris, the downstream purification filters will clog and fail. We have to check whether the initial data sorting mechanisms were functioning correctly.
-
-### 2. Security Controls
-
-These are the defensive barriers and authentication requirements built into the software to prevent unauthorized access. If an incident happened, we must determine whether someone bypassed the digital locks or the automated alarms failed to trigger. It is similar to investigating a bank robbery by first checking whether the vault door was left open or the security cameras were turned off.
-
-### 3. Sufficiency of Adversarial Testing
-
-Adversarial testing is the practice of intentionally attacking your own system during development to discover hidden weaknesses. We need to ask whether those simulated attacks were aggressive and realistic enough before the software launched. Imagine building a public bridge and testing its strength: if you only drive small passenger cars over it, that is not sufficient testing for a structure that must hold freight trains. We must verify that the stress tests matched real-world threats.
-
-### 4. Data Input and Output Controls
-
-These are the strict rules dictating what specific formats of information can enter the system and what acceptable results can leave it. If the system generated a harmful response, we need to know why the output filter did not catch it. Consider a factory producing canned goods: input controls ensure only fresh ingredients go into the machine, while output controls use metal detectors to ensure no contaminants end up in the final sealed cans.
-
-### 5. Fairness of the Outputs
-
-This requires analyzing the system's decisions to ensure they do not systematically disadvantage any specific group of people. We must investigate whether the failure resulted in biased or discriminatory actions. It is like reviewing a referee in a sports match to ensure they call fouls equally for both teams, rather than disproportionately penalizing one side.
-
-### 6. AI Provider Control Environment and Processes
-
-We must scrutinize the artificial intelligence provider's control environment — looking beyond the software itself to investigate the company that built it. We evaluate their internal management, employee training, and safety standards. If you get food poisoning from a bakery, you do not just throw away the bad pastry; you send a health inspector into their kitchen to check how they store their ingredients and clean their equipment.
-
-## From Reactive Scrambling to Proactive Readiness
-
-By thoroughly investigating all these areas, an organization can shift from a reactive posture to a proactive readiness posture. A **reactive posture** means you are always scrambling to clean up damage after a crisis has already hit. A **proactive readiness posture** means you use the lessons from one failure to build stronger defenses, update policies, and anticipate future threats before they materialize. You transition from patching leaks in a sinking boat to dry-docking the vessel and reinforcing the entire hull. This comprehensive approach is the only way to minimize the financial and reputational impact of future incidents.
-
-## Bringing the Incident-Response Lifecycle Full Circle
-
-The post-incident review closes the loop opened during preparation. The lessons captured here feed directly back into updated policies, refreshed model cards, stronger guardrails, and better tabletop scenarios — so the next time an algorithm misbehaves, the organization detects it sooner, assesses it faster, and responds with controls that have already been hardened against the last failure.
-
 <div class="takeaways" markdown="1">
 
-## Key Takeaways
+## What this episode covers
 
-* A post-incident review is a postmortem — a detailed autopsy that treats the AI system like a multi-stage assembly line and inspects every checkpoint for the root cause.
-* The six mandatory audit areas are data preprocessing, security controls, sufficiency of adversarial testing, input and output controls, fairness of outputs, and the AI provider's control environment.
-* Output controls and fairness checks matter as much as input controls — a harmful or discriminatory result signals a filter or bias the review must trace.
-* You must investigate the vendor's internal management, employee training, and safety standards, not just their software.
-* The goal is to shift from a reactive cleanup posture to a proactive readiness posture, feeding lessons back into stronger defenses and updated policies.
+* **The postmortem** — a detailed autopsy that treats the AI system like a multi-stage assembly line for root cause analysis.
+* **Data preprocessing** — checking whether initial data cleaning and sorting worked correctly before training.
+* **Security controls** — investigating whether digital locks were bypassed or alarms failed to trigger.
+* **Sufficiency of adversarial testing** — confirming the pre-launch attack simulations matched real-world threats.
+* **Data input and output controls** — auditing the rules governing what enters and leaves the system.
+* **Fairness of outputs** — analyzing decisions for bias or systematic disadvantage to any group.
+* **AI provider control environment** — scrutinizing the vendor's internal management, training, and safety standards.
+* **From reactive to proactive readiness** — using lessons learned to harden defenses and close the incident-response loop.
+
+Watch the full episode above for the worked examples and detailed explanations of each concept.
 
 </div>
 

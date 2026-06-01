@@ -75,61 +75,26 @@ permalink: /domain-2-ai-operations/ep35-incident-response-assess.html
 
 # AI Incident Response — Assess: Scope, Severity, and Response Tier
 
-Once an AI failure is detected, you have to figure out exactly how bad it is. This episode of the **ISACA Advanced in AI Audit (AAIA)** exam prep series covers **Phase 3 — Assess**, the investigative step that sits between detection and active response in the five-phase incident-response lifecycle. We explore how to systematically gather facts, measure the extent of a problem, and understand the real-world fallout when an intelligent system goes wrong. If a predictive algorithm suddenly starts denying loans to qualified applicants or leaking private customer data, this methodical approach lets you size the damage and gather legal and technical details without destroying critical evidence — helping your organization recover safely and avoid massive regulatory fines.
+This episode of the **ISACA Advanced in AI Audit (AAIA)** exam prep series covers Phase 3 — Assess, the investigative step that sits between detection and active response in the five-phase incident-response lifecycle. You'll see how teams systematically gather facts, size up the extent of a problem, and protect the evidence trail when an intelligent system goes wrong. The discussion gives auditors a structured way to measure damage and meet legal obligations without rushing decisions that reopen the wound.
 
 <div class="video-embed">
   <iframe src="https://www.youtube.com/embed/4BaZJbYXXFQ" title="AI Incident Response — Assess: Scope, Severity & Response Tier" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-## Adopt the Mindset of a Lead Detective
-
-When an unexpected failure or security breach happens within an artificial intelligence framework, you must shift into the mindset of a lead detective. The primary objective during this phase is to establish three core elements: the **timeline**, the **scope**, and the **impact** of the event.
-
-* **Timeline** dictates when the issue began and how it progressed over time.
-* **Scope** defines the boundaries of the problem — how many systems or users were touched by the error.
-* **Impact** measures the actual damage or negative consequences that resulted from the failure.
-
-Imagine a factory assembly line where a machine suddenly starts crushing products instead of packaging them. You need to know exactly what time the machine malfunctioned (the timeline), which specific conveyor belts were affected (the scope), and how many total items were destroyed (the impact).
-
-## Balancing Speed with Evidence Integrity
-
-During this investigation, speed is absolutely critical — but you must balance that speed with extreme caution. You have to gather your facts rapidly without compromising the integrity of the investigation. **Compromising integrity** means accidentally deleting logs, altering system states, or destroying the digital breadcrumbs that tell you exactly what caused the malfunction in the first place.
-
-To navigate this complex environment quickly, you should rely heavily on the **system documentation**. This documentation serves as a detailed map of how the intelligent model was built and how it is supposed to function, allowing you to zero in on anomalies much faster — and without trampling the evidence you will later need.
-
-## The Diagnostic Questions That Build the Picture
-
-To build a complete and accurate picture of the event, you must systematically answer a specific series of diagnostic questions.
-
-### Containment, Facts, and Harm
-
-The very first question is whether the malfunction or attack is **fully contained**, or if it is still actively causing damage. Next, strip away rumors and focus entirely on the **verified facts** of the situation. You must also identify exactly **who was negatively affected** and what specific harm they experienced. For instance, did a flawed medical screening tool accidentally delay urgent care for hundreds of patients, causing severe health risks?
-
-### Discovery Time and Breach Notification
-
-Another vital piece of information is determining the exact moment the problem was **initially discovered**. This timestamp is crucial because of **breach notification requirements** — strict legal rules that force organizations to inform regulators and the public about a security incident within a specific number of hours or days after discovery. Get this wrong and you risk missing a legally mandated reporting deadline.
-
-### Step-by-Step Details and Compromised Assets
-
-You must also document the granular, step-by-step details of what actually transpired, and map out precisely which **databases, software modules, and intelligent algorithms** were compromised. If the event was caused by a malicious attacker, you must figure out what specific **tactics** they deployed to bypass your security.
-
-### Identify Your Blind Spots
-
-Finally, you must clearly identify your **blind spots**. Ask what critical details are still unknown, and what specific facts you must uncover before you can safely turn the systems back on. Naming what you do not yet know is what keeps a premature restart from re-triggering the incident.
-
-## Why a Methodical Assessment Protects the Organization
-
-Evaluating an artificial intelligence crisis requires a careful balance of rapid response and meticulous evidence preservation. By systematically answering targeted questions about the timeline, scope, and impact, you protect the integrity of the investigation. This methodical approach ensures you meet your legal reporting obligations and creates a secure pathway to bring your technology back to normal operations — rather than rushing a restart that reopens the same wound.
-
 <div class="takeaways" markdown="1">
 
-## Key Takeaways
+## What this episode covers
 
-* The assess phase establishes three core elements: the timeline, the scope, and the impact of the AI incident.
-* Move fast but preserve evidence integrity — do not delete logs, alter system states, or destroy the digital breadcrumbs that explain the failure.
-* System documentation acts as a map that helps you zero in on anomalies quickly without trampling evidence.
-* Pin down the exact discovery time because breach notification requirements impose strict legal deadlines measured in hours or days.
-* Work through diagnostic questions on containment, verified facts, who was harmed, compromised assets, attacker tactics, and your remaining blind spots before reactivating systems.
+* **The lead detective mindset** — switching from operational thinking to evidence-driven investigation.
+* **Three core elements** — establishing timeline, scope, and impact of the AI incident.
+* **Balancing speed with evidence integrity** — moving fast without destroying the digital breadcrumbs.
+* **Leaning on system documentation** — using the model map to spot anomalies quickly and safely.
+* **Diagnostic questions on containment and verified facts** — separating active damage from rumors.
+* **Discovery time and breach notification requirements** — why the discovery timestamp drives legal deadlines.
+* **Step-by-step details and compromised assets** — mapping affected databases, modules, algorithms, and attacker tactics.
+* **Identifying blind spots** — naming what you still need to learn before safely reactivating systems.
+
+Watch the full episode above for the worked examples and detailed explanations of each concept.
 
 </div>
 

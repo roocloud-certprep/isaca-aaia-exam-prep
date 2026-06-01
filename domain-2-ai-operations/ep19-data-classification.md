@@ -75,53 +75,24 @@ permalink: /domain-2-ai-operations/ep19-data-classification.html
 
 # Data Classification for AI: Sensitivity, Tagging, and Treatment
 
-Sorting and labeling information becomes significantly more complicated when AI systems are involved, and **data classification** is one of the most practical skills in the **ISACA Advanced in AI Audit (AAIA)** syllabus. This episode of the AAIA exam prep series explores how classification works, why complex mixed-sensitivity files break automated tools, and how to align training data with the people authorized to use the final model. In your daily corporate life you might be asked to evaluate a new AI tool meant to help your human resources team draft emails — and if you understand data classification, you will know exactly how to verify what tier of company information that tool is allowed to read, ensuring it does not accidentally memorize and reveal executive salary details to unauthorized staff members.
+This episode of the **ISACA Advanced in AI Audit (AAIA)** exam prep series walks through how organizations sort and label information when AI systems are involved. You'll see why classification matters more once data flows into models, where automated tooling tends to struggle, and how training inputs must be matched to the audience that will eventually use the system. It's a foundational skill auditors lean on when evaluating any AI tool that touches corporate information.
 
 <div class="video-embed">
   <iframe src="https://www.youtube.com/embed/BEFjCZuuqiU" title="Data Classification for AI: Sensitivity, Tagging & Treatment" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-## What Data Classification Means
-
-The fundamental concept here is **data classification**. In plain English, this is the act of sorting your company's information into different buckets based on how secret or sensitive it is. For many years, businesses have relied on specific software tools — called **data classification technologies** — to do this sorting automatically.
-
-These tools are traditionally very good at spotting highly regulated information. If a document contains medical records, credit card numbers, or social security details, the software flags it and locks it down. However, the introduction of AI amplifies the risks associated with this process. Companies are currently struggling to properly label their data so that it can be fed into AI models safely and efficiently.
-
-Think of data classification like sorting laundry before putting it into a washing machine. Your standard clothes are public data, while a bright red shirt is your highly confidential data. If you fail to separate them and throw everything into the AI washing machine together, the colors bleed. Suddenly, all your standard clothes are stained pink — meaning your everyday public outputs might now contain traces of your deepest corporate secrets.
-
-## Complex Use Cases: When Public and Proprietary Data Mix
-
-Moving deeper, we must examine what happens when information is not easily categorized. We call these **complex use cases** — situations where a single file or project contains a blend of everyday knowledge and highly guarded company secrets. The two technical terms you will hear are **intellectual property** and **sensitive internal data**.
-
-Intellectual property refers to unique creations of the mind that a company owns, like patents or secret formulas. Sensitive internal data covers internal strategies that are not meant for the public eye. When these mix with standard information, automated sorting tools get confused.
-
-To illustrate, imagine a marketing department creating a major presentation for a new product launch. Half of the slides contain general industry statistics pulled from public news websites. The other half contains the top-secret, patented chemical formula of the new product, alongside internal profit margin projections. It is incredibly difficult to untangle the public news from the proprietary formula. If a business incorrectly tags that entire presentation as general knowledge, they expose their intellectual property to massive risk.
-
-## Audience Alignment: Matching Training Data to Authorized Users
-
-Finally, we need to discuss **audience alignment**. This concept revolves around matching the information an AI learns from with the people who are allowed to use it. To understand this, we need to clarify two terms: **model training data** and **end users**.
-
-Model training data is the massive library of text and numbers fed into the AI so it can learn how to operate. End users are the actual people typing questions into the AI once it is finished and deployed. A critical risk arises if there is a mismatch between these two elements.
-
-For instance, if an AI is designed for anyone on the internet to use, but it was educated using confidential customer files, we have a dangerous misalignment. This can lead to the disclosure of **embedded sensitive data**. Embedded data means the AI has memorized the secret information so deeply during its education that it might accidentally repeat it in a normal conversation.
-
-Imagine hiring a tour guide to show visitors around a bank. If you train that tour guide by giving them the combination codes to the main vault, there is a very high risk they might accidentally blurt out the numbers while answering a tourist's question. To prevent this, an organization must ensure that an AI built for public users is only ever trained on public information.
-
-## Why This Matters to AI Auditors
-
-For an auditor or risk manager, these three ideas form a chain of control. Classification determines the sensitivity tier of every input. Complex use cases reveal where automated tooling silently fails and mislabels proprietary content as harmless. Audience alignment then dictates the treatment: an AI can only be exposed to people whose authorization level matches the sensitivity of everything it has learned. Break any link and confidential information can leak through the model's outputs — the modern equivalent of the bank guide blurting out the vault code.
-
-When evaluating a vendor or internal tool, the practical questions follow directly from this lesson: What classification tiers can this system read? How does it handle files where public and proprietary content are mixed? And is the authorization level of its intended users strictly aligned with the most sensitive data it was trained on?
-
 <div class="takeaways" markdown="1">
 
-## Key Takeaways
+## What this episode covers
 
-* Data classification sorts company information into buckets by how secret or sensitive it is, and AI amplifies the risk of getting this wrong.
-* Traditional classification tools reliably catch regulated data like medical records, credit card numbers, and social security details, but companies still struggle to label data safely for AI.
-* Complex use cases mix intellectual property and sensitive internal data with public content, confusing automated tools and risking exposure if mislabeled as general knowledge.
-* Audience alignment requires the sensitivity of the model training data to match the authorization level of the end users.
-* Embedded data — secrets memorized deeply during training — can be repeated in normal conversation, so public-facing AI must be trained only on public information.
+* **Data classification** — what it is, why it exists, and how AI amplifies the risks of getting it wrong.
+* **Data classification technologies** — the traditional tools used to sort information and where they fall short.
+* **Complex use cases** — situations where intellectual property and sensitive internal data mix with public content.
+* **Audience alignment** — matching training data sensitivity to the authorization level of end users.
+* **Embedded data** — the risk of AI memorizing secrets during training and revealing them in conversation.
+* The **auditor's lens** for evaluating classification tiers, mixed-content handling, and user authorization in AI tools.
+
+Watch the full episode above for the worked examples and detailed explanations of each concept.
 
 </div>
 

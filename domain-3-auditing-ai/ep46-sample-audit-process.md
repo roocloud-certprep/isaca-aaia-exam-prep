@@ -75,57 +75,27 @@ permalink: /domain-3-auditing-ai/ep46-sample-audit-process.html
 
 # Sample AI Audit Process: Plan, Execute, and Report
 
-What does a complete artificial intelligence audit actually look like from start to finish? This episode of the **ISACA Advanced in AI Audit (AAIA)** exam prep series provides a comprehensive breakdown of the **AI audit lifecycle**, walking through every phase an auditor must navigate when evaluating a high-risk automated system. Understanding this full pipeline is essential: if your enterprise implements an automated tool for high-stakes decisions, you will know exactly how to structure the investigation to ensure it is legally compliant and ethically sound, and you can use this blueprint to evaluate any vendor software before your company signs a contract or puts customer data at risk. Throughout, we use the running example of a hospital system that automatically approves or denies patient treatment claims.
+What does a complete artificial intelligence audit actually look like from start to finish? This episode of the **ISACA Advanced in AI Audit (AAIA)** exam prep series provides a comprehensive walkthrough of the **AI audit lifecycle**, taking auditors through every phase required to evaluate a high-risk automated system from planning through long-term follow-up, using a hospital claims-approval system as a running example.
 
 <div class="video-embed">
   <iframe src="https://www.youtube.com/embed/PMje9soXezo" title="Sample AI Audit Process: Plan, Execute & Report" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-## Phase 1: Scoping
-
-Scoping means defining exactly what you will evaluate and, just as importantly, what you will ignore — like drawing the property lines before building a fence so you know where your jurisdiction ends. For our hospital claims system, scoping identifies the specific algorithms making the screening decisions, pinpoints every single data source (medical histories, intake forms, physician notes), maps out the exact logic the system uses to evaluate a case over time, and defines the regulatory boundaries by listing all the civil rights guidelines and emerging AI laws the system must obey.
-
-## Phase 2: Data Collection
-
-Before testing the software, you must scrutinize the information it was taught with. If you teach a child using a textbook full of lies, the child will fail the test — and the exact same logic applies to software. You gather the historical datasets used for training, such as past hospital approvals, patient demographics, and protected categories like race or age. You verify this information is complete, diverse, and error-free by comparing a sample against actual medical records. You inquire about the results of any previous data management assessments, and crucially you investigate privacy controls to confirm the original patients gave legal consent for their personal information to be used for machine learning.
-
-## Phase 3: Model Assessment
-
-This is where you open up the hood and evaluate how the mathematical engine was built and trained. You ask developers to explain their design process and how data flows through the system. You look at the **architecture** — the structural design of the software — which might use decision trees (essentially massive automated flowcharts) or neural networks (complex webs designed to mimic human brain cells). You evaluate the documentation for **hyperparameters**, which are dials or settings adjusted by a human programmer before the machine starts learning, similar to setting an oven temperature before baking. You review performance metrics like accuracy rates, including the **F1 score**, a calculation used to balance precision and recall so the system does not just blindly deny every patient to minimize risk. Importantly, you must ask developers why these exact targets were chosen to represent success.
-
-## Phase 4: Bias and Fairness Assessment
-
-You must ensure the system treats all groups of people equally and does not illegally discriminate. Imagine a toll booth that charges red cars double the price of blue cars for no logical reason — you are looking for that exact kind of unfairness in the software logic. You ask the engineering team how they embedded ethical considerations into their daily workflows, then scrutinize the output to detect disparities tied to protected characteristics. For example, if treatment claims from patients over the age of sixty are denied seventy percent of the time while they make up only thirty percent of the applicant pool, you have identified a massive red flag indicating a biased system.
-
-## Phase 5: Transparency and Explainability
-
-You must be able to understand and communicate exactly how the software arrived at a specific conclusion — like a math teacher demanding that students show their work rather than just writing down the final answer. You review the documentation to ensure it provides clear insights into the decision-making process. If a patient was recommended for immediate surgery because of a specific risk score or vital-sign history, you must verify those specific deciding criteria are plainly communicated to the human doctors using the tool.
-
-## Phase 6: Compliance Assessment
-
-This is your strict legal verification to ensure the system breaks no laws or mandated obligations. You verify all personal data is processed lawfully, transparently, and only for the exact purpose the user agreed to. You investigate where the software physically resides: is it running locally on an isolated workstation in the hospital basement, or is it hosted globally and accessible via the open internet? If it is global, you must ensure it complies with extra-jurisdictional mandates — the regulations of other countries that apply when data crosses international borders.
-
-## Phase 7: Performance and Outcome Assessment
-
-You need to see whether the system actually works well in the real world over a long period. You cannot judge a car's reliability by driving it once around the block; you have to see how it performs over thousands of miles. You verify the model consistently produces acceptable outcomes and compare its real-world success against the old manual way of doing things — for example, measuring whether patients approved by the automated system have better recovery rates after one year compared to those evaluated strictly by human administrators. If the software is built for internal use, this step may be blended into the model assessment phase; but if the company plans to sell or license the software commercially, this long-term outcome tracking becomes an entirely separate and mandatory phase.
-
-## Phase 8: Reporting
-
-This is where you formally document absolutely everything discovered during the investigation. The final audit report details the initial scope, the objectives, and the legal requirements. It explicitly lists every identified bias, compliance gap, ethical defect, accountability concern, and performance issue. Crucially, it must include actionable recommendations — like instructing the team to retrain the software with a more diverse dataset to eliminate a bias you found. Finally, you must obtain formal agreement and ownership from senior management regarding these findings.
-
-## Phase 9: Remediation and Monitoring
-
-Identifying the problems is useless if no one actually fixes them. The recommendations from your report become mandatory tasks assigned to management. A dedicated tracking application or mechanism must be used to oversee these actions, and the tracking process should be controlled by an appropriate and independent group, like the risk management department or the internal audit team. They will track progress until every single issue is resolved and report the final status to key stakeholders.
-
 <div class="takeaways" markdown="1">
 
-## Key Takeaways
+## What this episode covers
 
-* The AI audit lifecycle runs from scoping and data collection through model, bias, explainability, compliance, and performance assessments, ending in reporting and remediation.
-* Scoping draws clear jurisdiction lines, while data collection verifies training data is complete, diverse, error-free, and lawfully consented.
-* Model assessment inspects architecture, hyperparameters, and metrics like the F1 score, demanding developers justify why their success targets were chosen.
-* Bias assessment scrutinizes outputs against protected characteristics, and explainability requires the system to "show its work" to human decision-makers.
-* Reporting documents every finding with actionable recommendations and management sign-off, and an independent group tracks remediation until every issue is resolved.
+* **Phase 1: Scoping** — drawing clear evaluation boundaries, listing data sources, and mapping regulatory obligations.
+* **Phase 2: Data collection** — scrutinizing training data for completeness, diversity, accuracy, and lawful consent.
+* **Phase 3: Model assessment** — reviewing architecture, hyperparameters, and the metrics chosen to define success.
+* **Phase 4: Bias and fairness assessment** — checking outputs against protected characteristics for unfair disparities.
+* **Phase 5: Transparency and explainability** — verifying the system can show its work to human decision-makers.
+* **Phase 6: Compliance assessment** — confirming lawful processing and extra-jurisdictional obligations for global systems.
+* **Phase 7: Performance and outcome assessment** — measuring long-term real-world results against prior baselines.
+* **Phase 8: Reporting** — formally documenting findings, recommendations, and obtaining management sign-off.
+* **Phase 9: Remediation and monitoring** — tracking corrective actions to completion through an independent group.
+
+Watch the full episode above for the worked examples and detailed explanations of each concept.
 
 </div>
 

@@ -75,61 +75,25 @@ permalink: /domain-2-ai-operations/ep31-ai-threats.html
 
 # AI Threats: Data Poisoning, Prompt Injection, and Model Theft
 
-Artificial intelligence systems are vulnerable at every stage — when we build them, when we run them, and when end users interact with them. This episode of the **ISACA Advanced in AI Audit (AAIA)** exam prep series breaks down the major threats facing AI systems. Mastering these threat profiles has immense practical value: you will be equipped to advise your organization on whether a new automated tool is actually safe to deploy for office workflows, and you will know exactly what security questions to ask external vendors before signing a contract.
+This episode of the **ISACA Advanced in AI Audit (AAIA)** exam prep series walks through the major threats facing AI systems across the entire life cycle, from build through to live use. You'll see how attackers target different stages, the distinct categories of malicious activity that exist, and the unique risks that come with adopting vendor-built AI. The discussion equips auditors to ask sharp security questions of any internal team or external supplier proposing an AI tool.
 
 <div class="video-embed">
   <iframe src="https://www.youtube.com/embed/kh95HOcRPkk" title="AI Threats: Data Poisoning, Prompt Injection & Model Theft" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-## The Three AI Attack Surfaces
-
-The industry-standard framework divides AI vulnerabilities into three primary **attack surfaces** — an attack surface being any digital location where an unauthorized person might try to break in or cause damage:
-
-* **Development-time threats** occur while the system is actively being built — the construction phase. Vulnerabilities here involve the engineer workspaces and the supply chain where raw information is gathered.
-* **Runtime security threats** target the conventional computer systems hosting the model. AI requires standard web servers, software wrappers, and network infrastructure, so if a hacker exploits a traditional software flaw to access the server, the AI is compromised no matter how well it was designed.
-* **Threats through use** happen during routine daily operations, focusing on the information people type into the system and the answers it provides back.
-
-## Training Data Leakage
-
-The first major development threat is **training data leakage**. Training AI requires massive datasets, and data leakage happens when this highly sensitive information is stolen or copied out of the secure workspace, usually because of weak access controls along the digital supply chain. The leak might happen at the original collection source, during data cleaning, or directly from programmer workstations. Picture a high-security kitchen testing a secret recipe: if the doors are left unlocked and an assistant walks out with a bag of secret ingredients, that is data leakage.
-
-In the tech world, data scientists use highly flexible testing environments that prioritize convenience, so a simple command can accidentally or intentionally transfer thousands of private records to an external cloud drive. This unauthorized outward transfer is called **data exfiltration**, and organizations must build strict network barriers to prevent it.
-
-## Poisoning Attacks: Data and Model
-
-Poisoning attacks are divided into data poisoning and model poisoning. **Data poisoning** means deliberately injecting malicious or corrupted information into the training dataset to manipulate how the final system behaves. Finding these bad records is incredibly difficult because datasets are enormous, and attackers can introduce poison at the data source, through a compromised data broker, by intercepting network traffic, or during the data cleaning phase.
-
-There is also a huge risk with **in-context training**, where the AI reads external documents to find answers — often called **Retrieval Augmented Generation (RAG)**. Imagine giving a student an open-book test: if an attacker sneaks false information into that textbook, the student confidently gives the wrong answer. The ultimate impact of data poisoning is either a secret **backdoor** that triggers bad behavior on command, or general sabotage that ruins the reliability of the entire system.
-
-**Model poisoning** is a completely different approach. Instead of corrupting the raw information, the attacker directly tampers with the mathematical parameters, the core architecture, or the software libraries of the model itself. This can also happen if you purchase a pre-trained system from a vendor that was tampered with before delivery. Preventing direct model poisoning requires exceptionally strict access controls to the core programming environments.
-
-## Model Theft
-
-Creating an AI is a massive financial investment, so stolen models are highly valuable intellectual property — and they help hackers plan future adversarial attacks. An AI is essentially a highly complex mathematical formula represented by software code and configuration files. The most obvious form of **model theft** is a hacker breaking into a server and illegally downloading those exact files. However, an attacker can also steal a model without ever breaking in: by sending thousands of carefully designed questions and analyzing the exact answers, the attacker can reverse engineer the mathematical logic and build an exact digital clone — like a rival chef visiting your restaurant every day, tasting your signature dish, and eventually figuring out your secret recipe without ever stepping into your kitchen.
-
-## Threats Through Use: Injection, Evasion, and Inversion
-
-The most common threat through use is the **prompt injection** — an attack targeting generative systems with specifically crafted text commands that manipulate the system into ignoring its original safety rules, similar to hypnotizing a loyal guard into opening a vault by convincing them you are their new boss. These attacks are incredibly popular because anyone can attempt them through the normal user interface. An **indirect prompt injection** happens when the system reads a seemingly normal file that contains hidden malicious instructions. To defend, developers build structural templates that sanitize user inputs and install filters that monitor and block inappropriate outputs.
-
-Next is **model evasion**, where an attacker intentionally alters their input to slip past the detection capabilities of the AI. For instance, if a filter blocks certain keywords, an attacker might slightly misspell those words to bypass it while still conveying the malicious message — the goal being to force a misclassification.
-
-**Model inversion** tries to extract highly confidential information from the system. The attacker feeds in slightly modified inputs, observes the responses, and works backwards to deduce the hidden inner workings. Through this interrogation, the attacker can achieve **attribute inference** (figuring out sensitive details about people in the training data), **membership inference** (mathematically confirming if a specific person's record was used), and in extreme cases reconstruct near-perfect copies of the private training data.
-
-## Vendor Risk and Solution Disruption
-
-Many companies do not build their own systems from scratch; they purchase vendor-supplied AI out of the box. When you buy a pre-built system, the vendor handles the security of the training phase — but if that vendor suffered a data poisoning attack before you bought the software, your organization still suffers the negative impacts of that compromised system.
-
-Finally, **AI solution disruption** can cause massive operational damage. Attackers flood the system with a huge volume of requests or send incredibly complex math problems, consuming all the computing power and creating a **denial of service**. The system becomes so overwhelmed that it crashes and denies access to legitimate users entirely.
-
 <div class="takeaways" markdown="1">
 
-## Key Takeaways
+## What this episode covers
 
-* AI vulnerabilities span three attack surfaces: development-time, runtime security, and threats through use.
-* Training data leakage and exfiltration exploit weak access controls along the supply chain, demanding strict network barriers.
-* Data poisoning corrupts training data (including RAG documents) while model poisoning tampers directly with parameters, architecture, or libraries — including in pre-trained vendor models.
-* Models can be stolen by downloading files or by reverse engineering answers through thousands of crafted queries to build a clone.
-* Threats through use include prompt injection, model evasion (forcing misclassification), and model inversion (attribute and membership inference), while vendor risk and denial-of-service disruption round out the threat picture.
+* **The three AI attack surfaces** — development-time, runtime security, and threats through use.
+* **Training data leakage and exfiltration** — how weak supply chain controls let sensitive data walk out of the workspace.
+* **Data poisoning and RAG risks** — corrupting training datasets and the documents AI systems read at run time.
+* **Model poisoning** — tampering with parameters, architecture, libraries, or pre-trained vendor models.
+* **Model theft** — direct file theft and reverse engineering by querying the model thousands of times.
+* **Prompt injection, model evasion, and model inversion** — the main threats that arise during normal user interaction.
+* **Vendor risk and AI solution disruption** — inherited supplier vulnerabilities and denial-of-service attacks on AI services.
+
+Watch the full episode above for the worked examples and detailed explanations of each concept.
 
 </div>
 
