@@ -78,7 +78,7 @@ permalink: /domain-2-ai-operations/ep31-ai-threats.html
 This episode of the **ISACA Advanced in AI Audit (AAIA)** exam prep series walks through the major threats facing AI systems across the entire life cycle, from build through to live use. You'll see how attackers target different stages, the distinct categories of malicious activity that exist, and the unique risks that come with adopting vendor-built AI. The discussion equips auditors to ask sharp security questions of any internal team or external supplier proposing an AI tool.
 
 <div class="video-embed">
-  <iframe src="https://www.youtube.com/embed/kh95HOcRPkk" title="AI Threats: Data Poisoning, Prompt Injection & Model Theft" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/0QZ0z5TrNTU" title="AI Threats: Data Poisoning, Prompt Injection & Model Theft" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
 <div class="takeaways" markdown="1">
